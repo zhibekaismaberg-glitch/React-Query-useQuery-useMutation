@@ -1,0 +1,19 @@
+button {
+    padding: 10px 20px;
+    outline: none;
+    border: none;
+    border-radius: 16px;
+}
+
+/* Variants */
+.primary {
+    background-color: #F5D91F;
+}
+
+.text {
+    background-color: transparent;
+    border: none;
+    color: #000000;
+}
+
+
